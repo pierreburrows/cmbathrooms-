@@ -45,8 +45,25 @@ We pride ourselves on the quality of our work & our friendly service. CM Bathroo
 - Under Floor Heating - Electric System
 - Wall Tiling
 
+## Calls to action
+- Primary: WhatsApp — https://wa.me/447908163442 (prefilled: "Hi Craig, I'd like a quote for my bathroom")
+- Secondary: Call 07908 163442, Email Craig@bathroomsforyou.com
+- Sticky WhatsApp button on mobile, plus WhatsApp buttons in hero and contact section
+
+## Reviews (DEMO — replace with real customer quotes before launch)
+1. "Craig completely transformed our tired old bathroom into something we're genuinely proud to show off. The tiling is immaculate and he kept everything spotless throughout. Couldn't recommend him more."
+   — Sarah M., Hove
+
+2. "From the first visit Craig gave honest advice and helped us pick a layout that made the most of a small space. Finished on time, on budget, and the attention to detail is superb."
+   — James & Laura T., Brighton
+
+3. "We had our kitchen and utility room done and the result is stunning. Friendly, reliable, and clearly takes pride in his work. Already recommended him to two neighbours."
+   — Helen R., Lewes
+
+4. "The marble-effect tiling in our bathroom looks like something out of a showroom. Craig was easy to deal with and nothing was too much trouble."
+   — David P., Tunbridge Wells
+
 ## Still to confirm
-- Customer reviews
 - Whether kitchens should be listed as a headline service (kitchen photos supplied)
 
 ## Images (assets/images)
