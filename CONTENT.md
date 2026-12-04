@@ -3,7 +3,10 @@
 ## Business
 - Name: CM Bathrooms & Tiling
 - Tagline: Bathroom Specialists
+- Owner: Craig
+- Location: Brighton and Hove, United Kingdom
 - Phone: 07908 163442
+- Email: Craig@bathroomsforyou.com
 - Website (from T-shirt): www.BathroomsForYou.com — confirm whether this is the live domain
 - Facebook: https://www.facebook.com/cmtile/
 - Based in Sussex. Covers Sussex & Kent.
@@ -43,8 +46,6 @@ We pride ourselves on the quality of our work & our friendly service. CM Bathroo
 - Wall Tiling
 
 ## Still to confirm
-- Owner's name
-- Email address
 - Customer reviews
 - Whether kitchens should be listed as a headline service (kitchen photos supplied)
 
