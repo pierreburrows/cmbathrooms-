@@ -15,7 +15,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="preload" as="image" href="assets/img/bathroom-finished-09.webp">
+  <link rel="preload" as="image" href="assets/img/bathroom-finished-04.webp" media="(max-width: 860px)">
+  <link rel="preload" as="image" href="assets/img/bathroom-finished-09.webp" media="(min-width: 861px)">
   <link rel="stylesheet" href="css/style.css">
   <script type="application/ld+json">
   {
@@ -63,7 +64,10 @@
 
   <!-- HERO -->
   <section class="hero">
-    <img class="hero__bg" src="assets/img/bathroom-finished-09.webp" alt="" width="1229" height="808" fetchpriority="high">
+    <picture>
+      <source media="(max-width: 860px)" srcset="assets/img/bathroom-finished-04.webp" width="1440" height="1920">
+      <img class="hero__bg" src="assets/img/bathroom-finished-09.webp" alt="" width="1229" height="808" fetchpriority="high">
+    </picture>
     <div class="hero__shade"></div>
     <div class="container hero__content">
       <p class="eyebrow hero__a" style="--d:0">Brighton &amp; Hove &middot; Covering Sussex &amp; Kent</p>
