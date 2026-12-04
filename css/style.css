@@ -105,14 +105,16 @@ h3{font-size:1.35rem}
 .hero__bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:60% center;z-index:-2;
   animation:heroZoom 12s var(--ease) both}
 .hero picture{display:contents}
-@media (max-width:860px){.hero__bg{object-position:center 30%}}
+@media (max-width:860px){.hero__bg{object-position:72% center}}
 .hero__shade{position:absolute;inset:0;z-index:-1;
   background:linear-gradient(180deg,rgba(10,10,14,.4) 0%,rgba(10,10,14,.25) 35%,rgba(10,10,14,.82) 100%)}
 .hero__content{max-width:46rem;text-shadow:0 2px 14px rgba(0,0,0,.35)}
 .hero .eyebrow{color:var(--gold)}
-.hero h1{margin-bottom:1rem;text-wrap:balance}
-.hero .lead{color:rgba(255,255,255,.86);margin-bottom:1.8rem}
-.hero__actions{display:flex;flex-wrap:wrap;gap:.8rem}
+.hero h1{margin-bottom:.9rem;text-wrap:balance;font-weight:700}
+.hero .lead{color:rgba(255,255,255,.8);margin-bottom:1.8rem;max-width:30rem}
+.hero__actions{display:flex;flex-wrap:wrap;align-items:center;gap:.6rem 1.4rem}
+.hero__link{color:#fff;font-weight:600;padding:.6rem 0;border-bottom:1px solid rgba(255,255,255,.5);transition:border-color .3s}
+.hero__link:hover{border-color:#fff}
 .hero__a{opacity:0;transform:translateY(22px);animation:rise .9s var(--ease) forwards;animation-delay:calc(.15s + var(--d) * .12s)}
 .hero__scroll{position:absolute;left:50%;bottom:calc(1.2rem + env(safe-area-inset-bottom));transform:translateX(-50%);
   width:26px;height:42px;border:2px solid rgba(255,255,255,.5);border-radius:14px;display:none}
